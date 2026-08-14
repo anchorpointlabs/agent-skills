@@ -1,15 +1,18 @@
 # Agent Skills for Productivity
 
-Curated skills for AI agents — with human judgment baked in. Part of the Artificial Wisdom series.
+Curated skills for AI agents — with human judgment baked in. The Artificial Wisdom series from Anchor Point Labs.
 
-Artificial wisdom is artificial intelligence with human judgment. These skills are found, curated, and created to work with everyday AI, not just specialised agent platforms.
+Artificial wisdom is artificial intelligence with human judgment. These skills are found, curated, and created to work with everyday AI — not just specialised agent platforms.
 
-## Skill Categories
+## The Skills
 
-- **The Cockpit Rule** — decide per task: Autopilot (delegate), Collaboration (iterate together), Manual (do it yourself)
-- **Build the Rails** — design the workflow so AI can run it; process beats prompts (48% → 95% success, Andrew Ng)
-- **Storytelling Moat** — turn data into meaning (ABT: And, But, Therefore; SCQA)
-- **Manual Override** — think first, prompt second; interrogate the output
+| Skill | One line |
+|-------|----------|
+| [The Cockpit Rule](skills/cockpit-rule.md) | Decide per task: Autopilot, Collaboration, or Manual |
+| [The Builder & The Operator](skills/builder-operator.md) | The dual lens: design agents with boundaries, then steer them fused in the loop |
+| [Build the Rails](skills/build-the-rails.md) | Design the workflow so AI can run it — process beats prompts |
+| [The Storytelling Moat](skills/storytelling-moat.md) | Turn data into meaning with ABT and SCQA |
+| [Manual Override](skills/manual-override.md) | Think first, prompt second — protect your judgment |
 
 ## The Archetypes
 
@@ -17,6 +20,13 @@ Be the **Builder** (designs agents, boundaries, handoffs) and the **Operator** (
 
 Don't be the **Ghost** (invisible AI use), the **Peon** (no process — unstructured users perform 19pp worse, Harvard/BCG), the **Parrot** (passes data, no meaning), or the **Zombie** (never thinks first).
 
+## Sources & Inspiration
+
+- The Cockpit Rule — popularized by [Jeff Su](https://www.jeffsu.org/the-4-skills-ai-cant-replace/)
+- Centaurs & Cyborgs — Dell'Acqua et al., Harvard/BCG (2023)
+- The cost-benefit of delegation — Ethan Mollick
+- Workflow beats a single prompt (48% → 95%) — Andrew Ng
+
 ---
 
-© 2026 Anchor Point Labs / The Garrison Collective.
+© The Garrison Collective Pte. Ltd. / Anchor Point Labs. Free for personal and learning use. Commercial reuse or teaching from this material requires written permission.
