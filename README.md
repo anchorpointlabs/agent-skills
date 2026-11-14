@@ -1,8 +1,14 @@
-# Agent Skills for Productivity
+# Agent Skills for Companies
 
-Curated skills for AI agents — with human judgment baked in. The Artificial Wisdom series from Anchor Point Labs.
+The skills layer of **Company OS** — curated skills a company can install in its AI tooling, with human judgment baked in. The Artificial Wisdom series from Anchor Point Labs.
 
 Artificial wisdom is artificial intelligence with human judgment. These skills are found, curated, and created to work with everyday AI — not just specialised agent platforms.
+
+## How a company uses this repo
+
+1. **Install the skills.** Give your AI these files as context (Claude Projects, Gemini Gems, NotebookLM, or any system that accepts document grounding). Staff use them as working rules.
+2. **Add your SOPs.** Take your real standard operating procedures and rewrite them so an agent can follow them. Start from [`sop-templates/`](sop-templates/) — one template for agent-ready SOPs, one for staff AI-use policy, and a worked example.
+3. **Train on your own material.** The skills stick when they are drilled on the company's own documents, not on generic examples.
 
 ## The Skills
 
