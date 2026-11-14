@@ -9,16 +9,16 @@ Think of a pilot in the cockpit:
 | Mode | When | What it looks like |
 |------|------|--------------------|
 | **Autopilot** | Clear skies, low risk | Hand the task to AI with clear instructions, spot-check the output |
-| **Collaboration** | Takeoff and landing — more variables | You and AI iterate together until the output meets your standard |
-| **Manual** | Sensors fail — emergency | Do it yourself. AI can't do it well, or the risk is too high |
+| **Collaboration** | Takeoff and landing: more variables | You and AI iterate together until the output meets your standard |
+| **Manual** | Sensors fail: emergency | Do it yourself. AI can't do it well, or the risk is too high |
 
 ## The Cost-Benefit Equation (Mollick)
 
 Run three numbers before you pick a mode:
 
-1. **Human baseline time** — how long would this take you manually?
-2. **Probability of success** — how likely is AI to get it right?
-3. **AI process time** — how long to prompt, wait, and check?
+1. **Human baseline time**: how long would this take you manually?
+2. **Probability of success**: how likely is AI to get it right?
+3. **AI process time**: how long to prompt, wait, and check?
 
 **Autopilot** when AI time is far shorter, success is high, and you can catch errors at a glance.
 **Collaboration** when AI needs your direction but the total is still cheaper than manual.

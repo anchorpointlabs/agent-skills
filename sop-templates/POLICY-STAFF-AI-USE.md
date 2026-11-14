@@ -1,4 +1,4 @@
-# POLICY-STAFF-AI-USE — Rules for how staff use AI
+# POLICY-STAFF-AI-USE: Rules for how staff use AI
 
 Copy this file, adjust the lists, and distribute. The point is a shared line, not a long policy: staff should be able to answer "can I put this into the AI?" in five seconds.
 

@@ -1,4 +1,4 @@
-# SOP-TEMPLATE-AGENT — Agent-ready standard operating procedure
+# SOP-TEMPLATE-AGENT: Agent-ready standard operating procedure
 
 Copy this file, replace the bracketed text, and keep the structure. An agent with only this file in context must be able to complete the procedure without asking "how do I do X".
 
@@ -6,7 +6,7 @@ Copy this file, replace the bracketed text, and keep the structure. An agent wit
 
 **Purpose:** One sentence. What this procedure produces and why it exists.
 
-**Owner:** [role] — the human accountable for the outcome. The agent is a tool, not the owner.
+**Owner:** [role], the human accountable for the outcome. The agent is a tool, not the owner.
 
 **Trigger:** When does this procedure run? (event, request, schedule)
 
@@ -14,9 +14,9 @@ Copy this file, replace the bracketed text, and keep the structure. An agent wit
 - [input 1]: [where it lives, what format, who produces it]
 - [input 2]: ...
 
-**Steps:** Numbered, one action per step. Every decision is explicit — no "if needed", no "as appropriate".
+**Steps:** Numbered, one action per step. Every decision is explicit: no "if needed", no "as appropriate".
 
-1. [Action]. 
+1. [Action].
 2. Check [condition]:
    - If YES: go to step 3.
    - If NO: [what to do instead], then stop.

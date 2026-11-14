@@ -1,6 +1,6 @@
-# EXAMPLE — Expense claims, before and after
+# EXAMPLE: Expense claims, before and after
 
-A small procedure rewritten for an agent. The "before" is how a human SOP usually reads. The "after" is what an agent needs. Every line of the before is still there — the after just names what the before assumed.
+A small procedure rewritten for an agent. The "before" is how a human SOP usually reads. The "after" is what an agent needs. Every line of the before is still there; the after just names what the before assumed.
 
 ## Before (written for humans)
 
@@ -22,9 +22,9 @@ The human reader knows: what "finance" means, what format the claim takes, what 
 **Trigger:** The 25th of the month, or a staff member submits a claim.
 
 **Inputs:**
-- `expenses/submissions/[staff-id]-[YYYYMM].csv` — one row per expense: date, category, amount, description.
-- `expenses/receipts/[staff-id]/[claim-id].pdf|jpg` — receipt images for amounts above $20.
-- `finance/payout-details.csv` — bank account per staff id. Finance manager maintains this.
+- `expenses/submissions/[staff-id]-[YYYYMM].csv`: one row per expense: date, category, amount, description.
+- `expenses/receipts/[staff-id]/[claim-id].pdf|jpg`: receipt images for amounts above $20.
+- `finance/payout-details.csv`: bank account per staff id. Finance manager maintains this.
 
 **Steps:**
 1. Read the submission file. If it is missing or empty, reply "no claim received" and stop.
